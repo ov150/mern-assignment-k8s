@@ -18,7 +18,7 @@ root/
 │  ├─ elasticsearch/
 │  └─ docker-compose.yml
 ├─ frontend/          # React frontend application
-├─ docs/              # Documentation
+├─ devOps/              # Documentation
 
 ````
 
