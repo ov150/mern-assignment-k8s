@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: course-svc
+spec:
+  selector:
+    app: course-service
+  ports:
+    - port: 4100
+      targetPort: 4100
+  type: ClusterIP

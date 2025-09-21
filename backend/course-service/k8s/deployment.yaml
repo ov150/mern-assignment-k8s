@@ -1,0 +1,24 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: course-deployment
+  labels:
+    app: course-service
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: course-service
+  template:
+    metadata:
+      labels:
+        app: course-service
+    spec:
+      containers:
+      - name: course-container
+        image: under011/course-service:latest
+        ports:
+        - containerPort: 4100
+        envFrom:
+        - configMapRef:
+            name: course-config

@@ -1,0 +1,23 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: mern-ingress
+spec:
+  rules:
+  - host: myapp.local
+    http:
+      paths:
+      - path: /auth
+        pathType: Prefix
+        backend:
+          service:
+            name: auth-svc
+            port:
+              number: 4000
+      - path: /course
+        pathType: Prefix
+        backend:
+          service:
+            name: course-svc
+            port:
+              number: 4100

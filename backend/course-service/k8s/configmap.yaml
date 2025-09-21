@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: course-config
+data:
+  MONGO_URI: "mongodb://mongo-svc:27017/mern_assessment_courses"
+  ELASTICSEARCH_NODE: "http://elasticsearch-svc:9200"
+  REDIS_HOST: "redis-svc"
+  REDIS_PORT: "6379"
+  CACHE_TTL_SECONDS: "300"
